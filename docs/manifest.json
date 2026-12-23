@@ -3,9 +3,9 @@
   "short_name": "新聊",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#112255",
-  "theme_color": "#03173d",
-  "description": "allin.server 跨平台客户端",
+  "background_color": "#205FF3",
+  "theme_color": "#205FF3",
+  "description": "新聊即时通讯",
   "orientation": "any",
   "prefer_related_applications": false,
   "icons": [
